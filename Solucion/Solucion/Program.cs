@@ -1,4 +1,5 @@
 ﻿using System;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 class Program
 {
@@ -6,18 +7,19 @@ class Program
     static void Main()
 
     {
-        const string MSG_INPUT = "Entter numero entero";
-        const string MSG_INPUT2 = "Entter segundo numero entero";
+        const float EXCHANGE_RATE = 1.12f;
+        const string MSG_INPUT = "Enter amount in euros:";
+        const string MSG_RESULT = "Amount in dollars:";
 
-        const string MSG_RESULT = "la suma es";
 
-        int num1, num2, sum;
+        float euros, dollars;
 
         Console.WriteLine(MSG_INPUT);
-        num1 = Convert.ToInt32(Console.ReadLine());
-        num2 = Convert.ToInt32(Console.ReadLine());
-        sum = num1 + num2;
-        Console.WriteLine(MSG_RESULT + " " + sum);
+        euros = Convert.ToSingle(Console.ReadLine());
+
+        dollars = euros * EXCHANGE_RATE;
+         
+        Console.WriteLine(MSG_RESULT + " " + dollars);
 
 
 
