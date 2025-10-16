@@ -6,18 +6,18 @@ class Program
     static void Main()
 
     {
-        const string MSG_INPUT = "Entter numero entero";
-        const string MSG_INPUT2 = "Entter segundo numero entero";
+        const string MSG_INPUT_WIDTH = "Enter the width of the rectangle:";
+        const string MSG_INPUT_HEIGHT = "Enter the height of the rectangle:";
+        const string MSG_RESULT = "The area of the rectangle is:";
 
-        const string MSG_RESULT = "la suma es";
+        float width, height, area;
 
-        int num1, num2, sum;
-
-        Console.WriteLine(MSG_INPUT);
-        num1 = Convert.ToInt32(Console.ReadLine());
-        num2 = Convert.ToInt32(Console.ReadLine());
-        sum = num1 + num2;
-        Console.WriteLine(MSG_RESULT + " " + sum);
+        Console.WriteLine(MSG_INPUT_WIDTH);
+        width = Convert.ToInt32(Console.ReadLine());
+        Console.WriteLine(MSG_INPUT_HEIGHT);
+        height = Convert.ToInt32(Console.ReadLine());
+        area = width * height;
+        Console.WriteLine(MSG_RESULT + " " + area);
 
 
 
